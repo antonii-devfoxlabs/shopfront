@@ -4,7 +4,9 @@ Where the next change to Shopfront goes, and why each pattern is
 there. A name such as `payments.Card` is the name Card, defined in
 the part of the store called payments: the file named payments in
 your language's folder. It is the same in Python, JavaScript and
-TypeScript.
+TypeScript. Each language's
+tests check that every such name is still defined where the note
+says.
 
 ## Where a change goes
 
